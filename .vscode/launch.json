@@ -1,0 +1,10 @@
+{
+  "configurations": [
+    {
+      "type": "msedge",
+      "name": "http://sendData",
+      "request": "launch",
+      "url": "http://sendData"
+    }
+  ]
+}
